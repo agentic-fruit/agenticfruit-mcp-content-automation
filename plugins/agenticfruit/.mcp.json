@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "agenticfruit": { "type": "http", "url": "https://create.agenticfruit.com/mcp" }
+  }
+}
