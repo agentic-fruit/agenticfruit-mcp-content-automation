@@ -2,6 +2,11 @@
   "name": "agenticfruit",
   "version": "0.1.0",
   "description": "Daily TikTok hashtag trends inside Claude (read-only). Needs a free AgenticFruit account.",
-  "author": { "name": "AgenticFruit", "email": "support@agenticfruit.com" },
-  "homepage": "https://create.agenticfruit.com/guides/connect-to-claude"
+  "author": {
+    "name": "AgenticFruit",
+    "email": "support@agenticfruit.com"
+  },
+  "homepage": "https://create.agenticfruit.com/guides/connect-to-claude",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://create.agenticfruit.com/privacy"
 }
