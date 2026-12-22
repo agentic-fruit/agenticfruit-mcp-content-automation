@@ -5,7 +5,7 @@ Daily TikTok hashtag trends inside Claude. Read-only. Needs a free [AgenticFruit
 ## Claude Code
 
 ```
-/plugin marketplace add agentic-fruit/claude-plugins
+/plugin marketplace add agentic-fruit/agenticfruit-mcp-content-automation
 /plugin install agenticfruit@agenticfruit
 ```
 
